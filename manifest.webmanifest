@@ -1,0 +1,11 @@
+{
+  "name": "NEXUS NAVI",
+  "short_name": "NEXUS NAVI",
+  "description": "Карта и маршруты по Чеченской Республике",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="NEXUS NAVI — карта и построение маршрутов по Грозному и Чеченской Республике.">
+  <title>NEXUS NAVI</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">N</div>
+    <div><div class="brand">NEXUS <span>NAVI</span></div><div class="subbrand">ЧЕЧЕНСКАЯ РЕСПУБЛИКА</div></div>
+    <button id="locateBtn" class="icon-btn" aria-label="Моё местоположение">◎</button>
+  </header>
+  <main>
+    <section class="search-panel">
+      <label for="destination">Куда направляемся?</label>
+      <div class="search-row">
+        <input id="destination" placeholder="Адрес или место в Чечне" autocomplete="off">
+        <button id="searchBtn" class="primary-btn">Найти</button>
+      </div>
+      <div id="status" class="status">Введите адрес или название места.</div>
+      <div id="results" class="results"></div>
+      <div class="route-row">
+        <button id="routeBtn" class="secondary-btn" disabled>Построить маршрут</button>
+        <button id="clearBtn" class="ghost-btn">Сбросить</button>
+      </div>
+      <div id="routeInfo" class="route-info"></div>
+    </section>
+    <section class="map-wrap"><div id="map" aria-label="Карта"></div><div class="map-note">Карта © OpenStreetMap</div></section>
+  </main>
+  <footer>Пилотная версия · Проверяйте дорожные знаки и ситуацию на дороге.</footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
